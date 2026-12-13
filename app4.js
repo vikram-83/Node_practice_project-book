@@ -8,6 +8,7 @@ const server = http.createServer((req, res) => {
         const user = {
             name: "vikram",
             course: "Node.js", 
+            
             status: "Learning"   
         };
         res.statusCode = 200;

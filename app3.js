@@ -16,6 +16,7 @@ const server = http.createServer((req, res) =>{
             course : "B.tech cse"
           
         }
+
         const data2 = {
             age  : "20",
             batch : "2023-2027"
@@ -34,3 +35,5 @@ server.listen(5002,()=>{
     console.log("server is running on the port 5002");
 
 });
+
+
